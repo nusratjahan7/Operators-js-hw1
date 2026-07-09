@@ -4,8 +4,42 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div class="calc-card">
+      <h2>Calculator</h2>
+
+      <div class="input-group">
+        <label for="numOne">First Number</label>
+        <input type="number" id="numOne" value="0" />
+      </div>
+
+      <div class="input-group">
+        <label for="numTwo">Second Number</label>
+        <input type="number" id="numTwo" value="0" />
+      </div>
+
+      <button id="calcBtn">Calculate</button>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Addition:</span> <span id="addRes" class="result-value">-</span>
+        </div>
+        <div class="result-row">
+          <span>Subtraction:</span>
+          <span id="subRes" class="result-value">-</span>
+        </div>
+        <div class="result-row">
+          <span>Multiplication:</span>
+          <span id="mulRes" class="result-value">-</span>
+        </div>
+        <div class="result-row">
+          <span>Division:</span> <span id="divRes" class="result-value">-</span>
+        </div>
+      </div>
+    </div>
+
     <script src="./js/index.js"></script>
   </body>
 </html>

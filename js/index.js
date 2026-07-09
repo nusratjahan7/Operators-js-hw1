@@ -1,15 +1,27 @@
+const numOneInput = document.getElementById('numOne');
+const numTwoInput = document.getElementById('numTwo');
+const calcButton = document.getElementById('calcBtn');
 
-let a = 12;
-let b = 4;
+const addRes = document.getElementById('addRes');
+const subRes = document.getElementById('subRes');
+const mulRes = document.getElementById('mulRes');
+const divRes = document.getElementById('divRes');
 
-let addition = (a + b);
-console.log("addition =", addition);
+function performMath() {
 
-let subtraction = (a - b);
-console.log("subtraction =", subtraction);
+    let numOne = Number(numOneInput.value);
+    let numTwo = Number(numTwoInput.value);
 
-let multiplication = (a * b);
-console.log("multiplication =", multiplication);
+    let addition = numOne + numTwo;
+    let subtraction = numOne - numTwo;
+    let multiplication = numOne * numTwo;
 
-let division = (a / b);
-console.log("division =", division);
+    let division = numTwo === 0 ? "Cannot divide by 0" : (numOne / numTwo);
+
+    addRes.textContent = addition;
+    subRes.textContent = subtraction;
+    mulRes.textContent = multiplication;
+    divRes.textContent = division;
+}
+
+calcButton.addEventListener('click', performMath);
